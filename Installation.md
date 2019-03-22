@@ -11,4 +11,4 @@ In order to make the HoaLibrary plugin to work in Unity:
 
 ## Configure your project to use the HoaLibrary plugin.
 
-Go to **Edit** > **Project Settings** > **Audio** and select the "HoaLibrary Spatializer" as the Spatializer Plugin.
+Go to **Edit** > **Project Settings** > **Audio** and select `HoaLibrary Spatializer` as the Spatializer Plugin.
