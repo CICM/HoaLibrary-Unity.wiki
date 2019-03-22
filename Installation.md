@@ -35,6 +35,6 @@ You can, optionally, attach the **HoaLibraryAudioSource** script (found in **Ass
 This component has just two parameters : 
 - The **Gain** can be used to add more gain to this source.
 - The **optim** parameter sets the ambisonic optimisation to use for this source.
- - *Basic* means no optim
- - *MaxRe* correspond to the energy vector optimization.
- - *inPhase* correspond to the energy and velocity vector optimization
+  - *Basic* means no optim
+  - *MaxRe* correspond to the energy vector optimization.
+  - *inPhase* correspond to the energy and velocity vector optimization
