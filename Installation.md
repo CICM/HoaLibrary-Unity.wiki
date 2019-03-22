@@ -22,13 +22,13 @@ Go to **Edit** > **Project Settings** > **Audio** and select `HoaLibrary Spatial
 
 ## AudioSource configuration
 
-The AudioSource output must be routed to an Audio Mixer that has the `HoaLibrary Renderer` spatializer plugin on it. You will find a default one in the **HoaLibrary** > **Resources** folder called `HoaLibraryAudioMixer`.
+The AudioSource output must be routed to an Audio Mixer that has the `HoaLibrary Renderer` spatializer plugin on it. You will find a default one in the **Assets** > **HoaLibrary** > **Resources** folder called `HoaLibraryAudioMixer`.
 
 You will also need to check the Spatialize option and set the **Spatial Blend** parameter to 1.
 
 ## Components
 
-You can, optionally, attach the HoaLibraryAudioSource script to the object that owns the AudioSource.
+You can, optionally, attach the **HoaLibraryAudioSource** script (found in **Assets** > **HoaLibrary** > **Resources**) to the object that owns the AudioSource.
 
 <img width="439" alt="HoaLibrary Unity - AudioSource component" src="https://user-images.githubusercontent.com/1750257/54839756-d3fa9e80-4ccb-11e9-9497-0abce2b045d9.png">
 
