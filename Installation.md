@@ -1,3 +1,4 @@
-This plugin supports [Unity 2017.1](https://unity3d.com/get-unity/download) or newer.
+In order to make the HoaLibraryVR plugin to work in Unity:
+- Download and install Unity (this plugin supports **Unity 2017.1** or newer. => [Link](https://unity3d.com/get-unity/download)
 
-- You can Download the latest **HoaLibraryVR.unitypackage** from the [releases page](https://github.com/CICM/HoaLibrary-Unity/releases) of this repository.
+- Download the latest **HoaLibraryVR.unitypackage** from the [releases page](https://github.com/CICM/HoaLibrary-Unity/releases) of this repository.
