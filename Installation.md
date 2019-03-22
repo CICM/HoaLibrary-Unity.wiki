@@ -24,7 +24,7 @@ Go to **Edit** > **Project Settings** > **Audio** and select `HoaLibrary Spatial
 
 The AudioSource output must be routed to an Audio Mixer that has the `HoaLibrary Renderer` spatializer plugin on it. You will find a default one in the **Assets** > **HoaLibrary** > **Resources** folder called `HoaLibraryAudioMixer`.
 
-You will also need to check the Spatialize option and set the **Spatial Blend** parameter to 1.
+You will also need to check the **Spatialize** option and set the **Spatial Blend** parameter to 1.
 
 ## Components
 
