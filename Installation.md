@@ -1,7 +1,9 @@
 The HoaLibrary plugin for Unity is available for Mac and Windows and supports **Unity 2017.1** or newer.
 
+In order to make the *HoaLibrary* plugin to work in Unity, follow the informations below:
+
 ## Download
-In order to make the HoaLibrary plugin to work in Unity:
+
 - Download and install Unity [here](https://unity3d.com/get-unity/download)
 
 - Download the latest **HoaLibrary.unitypackage** from the [releases page](https://github.com/CICM/HoaLibrary-Unity/releases) of this repository.
