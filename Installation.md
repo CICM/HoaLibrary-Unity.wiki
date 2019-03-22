@@ -28,10 +28,13 @@ You will also need to check the Spatialize option and set the **Spatial Blend** 
 
 ## Components
 
-You can, optionally, attach the **HoaLibraryAudioSource** script (found in **Assets** > **HoaLibrary** > **Resources**) to the object that owns the AudioSource.
+You can, optionally, attach the **HoaLibraryAudioSource** script (found in **Assets** > **HoaLibrary** > **Resources**) to the object that owns the AudioSource to control some additional spatializer parameters.
 
 <img width="439" alt="HoaLibrary Unity - AudioSource component" src="https://user-images.githubusercontent.com/1750257/54839756-d3fa9e80-4ccb-11e9-9497-0abce2b045d9.png">
 
 This component has just two parameters : 
 - The **Gain** can be used to add more gain to this source.
 - The **optim** parameter sets the ambisonic optimisation to use for this source.
+ - *Basic* means no optim
+ - *MaxRe* correspond to the energy vector optimization.
+ - *inPhase* correspond to the energy and velocity vector optimization
