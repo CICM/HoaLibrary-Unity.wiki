@@ -18,8 +18,20 @@ In order to make the *HoaLibrary* plugin to work in Unity, follow the informatio
 
 Go to **Edit** > **Project Settings** > **Audio** and select `HoaLibrary Spatializer` as the Spatializer Plugin :
 
-![Project settings](https://user-images.githubusercontent.com/1750257/54838928-0b684b80-4cca-11e9-9b80-f897c1f8fe90.png)
+<img width="541" alt="HoaLibrary Unity - Project Settings" src="https://user-images.githubusercontent.com/1750257/54838928-0b684b80-4cca-11e9-9b80-f897c1f8fe90.png">
+
+## AudioSource configuration
+
+The AudioSource output must be routed to an Audio Mixer that has the `HoaLibrary Renderer` spatializer plugin on it. You will find a default one in the **HoaLibrary** > **Resources** folder called `HoaLibraryAudioMixer`.
+
+You will also need to check the Spatialize option and set the **Spatial Blend** parameter to 1.
 
 ## Components
 
-<img width="439" alt="HoaLibrary AudioSource component" src="https://user-images.githubusercontent.com/1750257/54839756-d3fa9e80-4ccb-11e9-9497-0abce2b045d9.png">
+You can, optionally, attach the HoaLibraryAudioSource script to the object that owns the AudioSource.
+
+<img width="439" alt="HoaLibrary Unity - AudioSource component" src="https://user-images.githubusercontent.com/1750257/54839756-d3fa9e80-4ccb-11e9-9497-0abce2b045d9.png">
+
+This component has just two parameters : 
+- The **Gain** can be used to add more gain to this source.
+- The **optim** parameter sets the ambisonic optimisation to use for this source.
