@@ -6,10 +6,12 @@ In order to make the HoaLibrary plugin to work in Unity:
 
 - Download the latest **HoaLibrary.unitypackage** from the [releases page](https://github.com/CICM/HoaLibrary-Unity/releases) of this repository.
 
-## Configure your project to use the HoaLibrary plugin.
+## Install
 
 - Open an existing project or create a new one.
 
-- Import the HoaLibrary.unitypackage you downloaded using the **Assets** > **Import Package** > **Custom Package**.
+- Import the **HoaLibrary.unitypackage** you just downloaded by using the **Assets** > **Import Package** > **Custom Package** menu.
+
+## Configure your project to use the HoaLibrary plugin.
 
 Go to **Edit** > **Project Settings** > **Audio** and select `HoaLibrary Spatializer` as the Spatializer Plugin.
