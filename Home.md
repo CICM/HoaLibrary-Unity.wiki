@@ -45,3 +45,5 @@ This component has just two parameters :
 
 You will find two demos in the HoaLibrary package.
 Navigate through **Assets** > **HoaLibrary** > **Demos** to explore them.
+
+<img width="1552" alt="HoaLibrary for Unity package" src="https://user-images.githubusercontent.com/1750257/54919682-bd3d8d00-4f01-11e9-8ef6-f94215f0245f.png">
