@@ -40,3 +40,8 @@ This component has just two parameters :
   - *Basic* means no optim
   - *MaxRe* correspond to the energy vector optimization.
   - *inPhase* correspond to the energy and velocity vector optimization
+
+## Demos
+
+You will find two demos in the HoaLibrary package.
+Navigate through **Assets** > **HoaLibrary** > **Demos** to explore them.
